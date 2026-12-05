@@ -1,0 +1,73 @@
+# --- Python & Virtual Environments ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+ENV/
+*.whl
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints/
+# Uncomment the next line if you prefer committing clean notebooks without cell outputs:
+# *.nbconvert.ipynb
+
+# --- Machine Learning, Deep Learning & Edge Weights ---
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.gguf
+*.bin
+*.pkl
+*.joblib
+*.h5
+*.pb
+*.tflite
+runs/
+wandb/
+mlruns/
+
+# --- Datasets, Large Media & Local Databases ---
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.mp4
+*.avi
+*.mov
+*.wav
+*.mp3
+
+# --- Secrets, API Keys & Environment Files ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+service-account*.json
+
+# --- Node / Web / Build Artifacts (if you wire up frontends or APIs) ---
+node_modules/
+.next/
+out/
+coverage/
+
+# --- Editors & OS Artifacts ---
+.vscode/settings.json
+.vscode/launch.json
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
