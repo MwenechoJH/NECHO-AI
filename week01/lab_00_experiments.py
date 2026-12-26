@@ -7,11 +7,6 @@ class User(BaseModel):
 
 user = User(name="Mwenecho", age=20)
 print(user.name)
-user.name = input("Enter User Name:")
-if user.name.startswith("M"):
-    print("Wow, both names start with M")
 
-if "e" in user.name:
-    print("Both our names have e in them")
-
-
+User.model_validate({"name": "Mwenecho", "age":20})
+print(User.model_json_schema())
